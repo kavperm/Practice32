@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/bottom_teas"
+        android:icon="@drawable/ic_tea"
+        android:title="Чаи" />
+    <item
+        android:id="@+id/bottom_accessories"
+        android:icon="@drawable/ic_accessory"
+        android:title="Аксессуары" />
+    <item
+        android:id="@+id/bottom_offers"
+        android:icon="@drawable/ic_offer"
+        android:title="Акции" />
+</menu>
